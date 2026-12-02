@@ -3,43 +3,65 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cina Ha's Portfolio About Page</title>
+    <title>Cina Ha | UI/UX Designer Portfolio</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header>
-      <nav aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="about.html" class="current">About</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="resume.html">Resume</a>
+      <nav id="hamburger-nav">
+        <a href="index.html" class="logo">
+          <img src="svgs/blueWebsiteLogoClear.svg" alt="" class="logo-img" />
+          <span class="logoText">Cina Ha</span>
+        </a>
+        <div class="hamburger-menu">
+          <div class="hamburger-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="menu-links">
+            <li class="nav">
+              <a href="index.html" onclick="toggleMenu()">Home</a>
+            </li>
+            <li class="nav">
+              <a href="about.html" class="current" onclick="toggleMenu()"
+                >About</a
+              >
+            </li>
+            <li class="nav">
+              <a href="portfolio.html" onclick="toggleMenu()">Portfolio</a>
+            </li>
+            <li class="nav">
+              <a href="resume.html" onclick="toggleMenu()">Resume</a>
+            </li>
+          </div>
+        </div>
       </nav>
     </header>
-    <main>
-      <section id="about">
-        <div class="center_title_paragraph">
-          <p class="center_title_paragraph">Learn More</p>
-          <h1 class="about-title">About Me</h1>
+    <section id="about">
+      <div class="aboutFrame">
+        <div>
+          <img
+            src="images/gwangjuRedPfp.jpeg"
+            alt="DigiCam picture of Cina Ha in red top, white skirt, with baseball stadium behind her in Gwangju, South Korea."
+            class="about-pic"
+          />
+          <p class="smallAbtText">*Me in Gwangju, South Korea!</p>
         </div>
-        <img
-          src="images/koreaGwangjuAboutPic.jpg"
-          alt="Cina Ha sitting on a grassy field in front of a baseball field with red stands in the background."
-          class="about_pfp"
-        />
-        <div class="about_me_text">
-          <p>
-            I am a UI/UX designer and an aspiring front end developer. As an
-            aspiring front end developer, I coded my entire website on Visual
-            Studio Code! I want to focus on creating engaging and user-focused
-            that is supported by UX research and design principles.
+        <div class="aboutTextFrame">
+          <h1 class="abouth1">About Me</h1>
+          <p class="aboutMeText">
+            As a UI/UX Designer and Front End Developer, I want to focus on
+            creating engaging, accessible and user-focused that is supported by
+            UX research, design principles, and HCI principles.
           </p>
-          <p>
-            I was born in Ho Chi Minh City, Vietnam, and was raised in North
-            Philly! I am of Cantonese descent and speak Cantonese fluently. I
-            speak English, Cantonese, and Spanish, and I'm learning Korean and
-            Mandarin.
+          <p class="aboutMeText">
+            I was born in Ho Chi Minh City, Vietnam, and was raised/living in
+            North Philly! I am of Cantonese descent and speak Cantonese
+            fluently. I speak English, Cantonese, and Spanish, and I'm learning
+            Korean and Mandarin.
           </p>
-          <p>
+          <p class="lastLi">
             In my free time, I love traveling, playing the violin, and gaming! I
             have been to <b>seven</b> countries: Vietnam, France, Canada, South
             Korea, China, Hong Kong, and Taiwan! I'm a self-taught violinist and
@@ -47,15 +69,28 @@
             are League of Legends, Minecraft, and WildRift.
           </p>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
+
     <footer>
-      <nav aria-label="Footer">
-        <a href="index.html">Home</a>
-        <a href="about.html" class="current">About</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="resume.html">Resume</a>
-      </nav>
+      <div class="footerLeft">
+        <a href="index.html" class="footerRightIconFooter">
+          <img
+            src="svgs/blueWebsiteLogoClear.svg"
+            alt=""
+            class="footerlogo-img"
+          />
+          <span class="flogoTextFooter">Cina Ha</span>
+        </a>
+        <div class="footerLeftFullText">
+          <p class="pHeading">Cina Ha</p>
+          <div class="footerLeftSmallP">
+            <p class="smallPText">UI/UX Designer & Researcher</p>
+            <p class="smallPText">Front End Developer</p>
+          </div>
+        </div>
+      </div>
     </footer>
+    <script src="main.js"></script>
   </body>
 </html>

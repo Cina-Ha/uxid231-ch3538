@@ -3,67 +3,114 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cina Ha's Portfolio Home Page</title>
+    <title>Cina Ha | UI/UX Designer Portfolio</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <!--Practice Notes!-->
     <header>
-      <nav aria-label="Primary">
-        <a href="index.html" class="current">Home</a>
-        <a href="about.html">About</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="resume.html">Resume</a>
+      <nav id="hamburger-nav">
+        <a href="index.html" class="logo">
+          <img src="svgs/blueWebsiteLogoClear.svg" alt="" class="logo-img" />
+          <span class="logoText">Cina Ha</span>
+        </a>
+        <div class="hamburger-menu">
+          <div class="hamburger-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="menu-links">
+            <li class="nav">
+              <a href="index.html" class="current" onclick="toggleMenu()"
+                >Home</a
+              >
+            </li>
+            <li class="nav">
+              <a href="about.html" onclick="toggleMenu()">About</a>
+            </li>
+            <li class="nav">
+              <a href="portfolio.html" onclick="toggleMenu()">Portfolio</a>
+            </li>
+            <li class="nav">
+              <a href="resume.html" onclick="toggleMenu()">Resume</a>
+            </li>
+          </div>
+        </div>
       </nav>
     </header>
-    <main>
-      <section id="hero">
-        <img
-          src="images/koreaCafePfp.png"
-          alt="Close up of Cina Ha sitting in a cafe in Korea with a brown, nature background."
-          class="hero_pfp"
-        />
-        <div class="center_title_paragraph">
-          <p class="center_title_paragraph">Hiya! I'm</p>
-          <h1 class="hero-title">Cina Ha</h1>
-          <p id="hero_accent_text">UI/UX Designer & Front End Developer</p>
-        </div>
-      </section>
 
-      <section id="projects_home">
-        <p class="center_title_paragraph">Browse My Recent</p>
-        <h2 class="projects_h2">Projects</h2>
-        <section class="project_card">
-          <h3 class="indexh3">Asian American Women's Coalition Case Study</h3>
-          <img src="images/aawcredesign.jpg" class="project-card-image" />
-          <p>
-            A redesign of a Philadelphia non-profit for Asian American women
-            website on three interfaces and deep, meaningful UX research.
+    <section id="hero">
+      <div class="heroImgDecals">
+        <img
+          class="heroImg"
+          src="images/koreaCafePfp.png"
+          alt="Selfie of Cina Ha in Korea Cafe"
+        />
+      </div>
+      <div class="heroInfoTextButton">
+        <div class="heroAllText">
+          <p class="heroTextOne">Hiya! I'm</p>
+          <h1>Cina Ha</h1>
+          <p class="heroTextThree">UI/UX Designer & Front End Developer</p>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <div class="projectsTinyHeading">
+        <p>Browse My Recent</p>
+        <h2>Projects</h2>
+      </div>
+      <div class="aawcCard">
+        <img
+          src="images/aawcLogoProjectCard.jpg"
+          alt="Asian American Women's Coalition Case Study Picture With Website Redesign and a Girl Hugging AAWC Rep"
+          class="project-img"
+          onclick="location.href = 'project1.html'"
+        />
+        <div class="aawcPCTxt">
+          <p class="proimgHeader">Asian American Women's Coalition</p>
+          <p class="proimgText">
+            A redesign of a native Philadelphia non-profit website on three
+            interfaces through deep, meaningful UX research.
           </p>
-          <button class="btn" onclick="location.href = 'projects.html'">
-            View Project
-          </button>
-        </section>
-        <section class="project_card">
-          <h3 class="indexh3">Britannica HCI Research & Wireframing</h3>
-          <img src="images/britannicalogo.jpg" class="project-card-image" />
-          <p>
-            A wireframe project involving intricate research to improving user
+        </div>
+      </div>
+      <div class="britannicaCard">
+        <img
+          src="images/britannicaLogoProjectCard.jpg"
+          alt="Logo of Britannica Dakr Blue"
+          class="project-img"
+          onclick="location.href = 'project2.html'"
+        />
+        <div class="aawcPCTxt">
+          <p class="proimgHeader">Britannica HCI Research & Wireframing</p>
+          <p class="proimgText">
+            A wireframe project involving intricate research to improve user
             experience through key HCI principles.
           </p>
-          <button class="btn" onclick="location.href = 'project 2.html'">
-            View Project
-          </button>
-        </section>
-      </section>
-    </main>
+        </div>
+      </div>
+    </section>
+
     <footer>
-      <nav aria-label="Footer">
-        <a href="index.html" class="current">Home</a>
-        <a href="about.html">About</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="resume.html">Resume</a>
-      </nav>
+      <div class="footerLeft">
+        <a href="index.html" class="footerRightIconFooter">
+          <img
+            src="svgs/blueWebsiteLogoClear.svg"
+            alt=""
+            class="footerlogo-img"
+          />
+          <span class="flogoTextFooter">Cina Ha</span>
+        </a>
+        <div class="footerLeftFullText">
+          <p class="pHeading">Cina Ha</p>
+          <div class="footerLeftSmallP">
+            <p class="smallPText">UI/UX Designer & Researcher</p>
+            <p class="smallPText">Front End Developer</p>
+          </div>
+        </div>
+      </div>
     </footer>
+    <script src="main.js"></script>
   </body>
 </html>

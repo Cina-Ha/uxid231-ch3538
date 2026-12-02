@@ -3,26 +3,367 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cina Ha's Portfolio About Page</title>
+    <title>Cina Ha | UI/UX Designer Portfolio</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header>
-      <nav aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="portfolio.html" class="current">Portfolio</a>
-        <a href="resume.html">Resume</a>
+      <nav id="hamburger-nav">
+        <a href="index.html" class="logo">
+          <img src="svgs/blueWebsiteLogoClear.svg" alt="" class="logo-img" />
+          <span class="logoText">Cina Ha</span>
+        </a>
+        <div class="hamburger-menu">
+          <div class="hamburger-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="menu-links">
+            <li class="nav">
+              <a href="index.html" onclick="toggleMenu()">Home</a>
+            </li>
+            <li class="nav">
+              <a href="about.html" onclick="toggleMenu()">About</a>
+            </li>
+            <li class="nav">
+              <a href="portfolio.html" class="current" onclick="toggleMenu()"
+                >Portfolio</a
+              >
+            </li>
+            <li class="nav">
+              <a href="resume.html" onclick="toggleMenu()">Resume</a>
+            </li>
+          </div>
+        </div>
       </nav>
     </header>
-    <main></main>
+    <section id="project-1">
+      <div class="project1-container">
+        <img
+          src="images/aawcLogoProjectCard.jpg"
+          alt="Asian American Women's Coalition Case Study Picture With Website Redesign and a Girl Hugging AAWC Rep"
+          class="project-img"
+          onclick="location.href = 'project1.html'"
+        />
+
+        <h1 class="title">AAWC Case Study</h1>
+        <div class="timelineFrame">
+          <div class="projTimelineInfo">
+            <p><b>Role</b></p>
+            <p>UX Designer (Solo)</p>
+          </div>
+          <div class="projTimelineInfo">
+            <p><b>Timeline</b></p>
+            <p>Sept 2025 - Jun 2026</p>
+          </div>
+          <div class="projTimelineInfo">
+            <p><b>Project Type</b></p>
+            <p>UI/UX Research & Design</p>
+          </div>
+          <div class="lastLi">
+            <p><b>Tools</b></p>
+            <p>Figma</p>
+          </div>
+        </div>
+        <hr class="custom-line" />
+
+        <div class="h3pOverview">
+          <h3>Overview</h3>
+          <p>
+            Over 30 weeks, I learned how to conduct a case study through UX
+            research and usability testing, low-fidelity Figma protoytypes, and
+            high-fidelity Figma prototypes in my UXID classes. I conducted my
+            case study on the Asian American Women's Coalition website, a
+            Philadelphia-native non-profit organization, and aimed to increase
+            engagement and outreach.
+          </p>
+        </div>
+
+        <hr class="custom-line" />
+
+        <div class="projSectionTitle">
+          <p>Phase 01</p>
+          <h2>UX Research</h2>
+        </div>
+
+        <hr class="custom-line" />
+
+        <div class="h3pOverview">
+          <h3>Research Analysis</h3>
+          <p>
+            The UX research I conducted on AAWC was thorough and provided
+            valuable insights to the company's values and operations. Online
+            research provided me with information about the company's branding.
+            UX research/interviews allowed me to understand the real UI/UX
+            challenges that users face when navigating the website.
+          </p>
+        </div>
+
+        <div class="project-photos">
+          <img
+            src="images/shortInitialResearch.png"
+            alt="Short Initial Research on AAWC's Mission, Objectives, and History"
+            class="initial-research-pic"
+          />
+          <p class="subtitles">
+            Brief Overview of AAWC's Core Values & Branding
+          </p>
+        </div>
+      </div>
+
+      <div class="h3pOverview">
+        <h3>User Experience Research</h3>
+        <p>
+          I interviewed past AAWC alumni and scholarship recipients to build
+          accurate User Personas, User Journey Maps, And User Empathy Maps.
+          These mappings helped me understand the flow I needed to implement
+          onto the website: simple and easy, but modernized.
+        </p>
+      </div>
+      <div class="project-photos">
+        <img
+          src="images/userInterviewBriefHighlights.png"
+          alt="User Interview Research questions/answers transcription of my interview with Jessica, an AAWC Alumni"
+          class="userInterviewPic"
+        />
+        <p class="subtitles">AAWC Alumni & Member Interviews</p>
+      </div>
+      <div class="ulh3Overview">
+        <h2>Key Takeaways</h2>
+      </div>
+      <p>
+        Asian American Women's Coalition is a pure non-profit organization,
+        where their entire executive board consists of entirely volunteers.
+        Their core value is giving back to the community via outreach and civic
+        engagement. Despite their aspirations, they've fallen short in a
+        successful, widespread digital presence.
+      </p>
+      <div class="ulh3Overview">
+        <h3>Benefits</h3>
+        <ul>
+          <li>Long legacy of giving back to the Philadelphia community</li>
+          <li class="lastLi">
+            Scholarship applications are easy to access and submit
+          </li>
+        </ul>
+      </div>
+      <div class="ulh3Overview">
+        <h3>Obstacles</h3>
+        <ul>
+          <li>
+            Little to no social media presence or engagement, a main avenue of
+            advertising that is untapped
+          </li>
+
+          <li>
+            Website isn't engaging at all, and AAWC members and alumni report
+            never using the website outside of scholarship applications
+          </li>
+          <li>
+            No reason for users to revist the website, leading to 0 foot traffic
+          </li>
+          <li class="lastLi">
+            Website UI/Design is outdated and isn't properly updated
+          </li>
+        </ul>
+      </div>
+      <div class="ulh3Overview">
+        <h3>Design Priorities</h3>
+        <ol>
+          <li>
+            Update the website and seriously rework the content, modernize the
+            interface
+          </li>
+          <li>
+            Show the date Scholarship Applications open, the time frame, and
+            document requirements
+          </li>
+          <li>
+            Cut out older information, archives, and names. Less intimidating
+            and overloading for users to navigate through the website.
+          </li>
+          <li>
+            Create incentives for members/non-members to visit the website like
+            event/workshop sign-ups.
+          </li>
+          <li class="lastLi">
+            Add more events/any events to the calendar and keep it consistently
+            updated
+          </li>
+        </ol>
+      </div>
+      <hr class="custom-line" />
+
+      <div class="projSectionTitle">
+        <p>Phase 02</p>
+        <h2>Med-Fidelity Design</h2>
+      </div>
+
+      <hr class="custom-line" />
+
+      <div class="ulh3Overview">
+        <h2>What is the main design problem?</h2>
+      </div>
+
+      <div class="ulh3Overview">
+        <p>
+          People who navigate AAWC's website sees no reason to revisit the site.
+          With a hard-to-find calendar that is 5+ clicks into the website and a
+          scholarship page that only houses a single google form link, I made it
+          my priority to rework these two main paths that a user expects to be
+          engaging on every website.
+        </p>
+      </div>
+      <div class="project-photos">
+        <img
+          src="images/aawcHomePageScreenshot.png"
+          alt="Screenshot of AAWC website homepage with columns of bland text and one interactive, small button to donate"
+          class="Interview-research-pic"
+        />
+        <p class="subtitles">
+          Small, uninspiring interactive element and lengthy, tiny text
+        </p>
+      </div>
+      <div class="project-photos">
+        <img
+          src="images/aawcScholarshipScreenshot.png"
+          alt="Short description about scholarship applications and a hyperlink to an email and an external google form"
+          class="Interview-research-pic"
+        />
+        <p class="subtitles">
+          Only A Underlined Link To Follow To External Google Form/Email
+        </p>
+      </div>
+
+      <div class="ulh3Overview">
+        <h2>My Med-Fidelity Solution</h2>
+      </div>
+
+      <div class="ulh3Overview">
+        <p>
+          I added events to the main home page instead of leaving it in an
+          outdated calendar that is 5+ clicks away from the user and their goal.
+          Furthermore, the scholarship page is now interactive and shows you
+          information about the scholarship without sending you to an unknown
+          external source.
+        </p>
+      </div>
+      <div class="project-photos">
+        <img
+          src="images/homepageMedFid.jpg"
+          alt="User Interview Research"
+          class="Interview-research-pic"
+        />
+        <p class="subtitles">Interactive Element On Home Page</p>
+      </div>
+      <div class="project-photos">
+        <img
+          src="images/scholarshipMedFid.jpg"
+          alt="User Interview Research"
+          class="Interview-research-pic"
+        />
+        <p class="subtitles">
+          Information & Interactions On The Scholarship Page
+        </p>
+      </div>
+
+      <hr class="custom-line" />
+
+      <div class="projSectionTitle">
+        <p>Phase 03</p>
+        <h2>High-Fidelity Design</h2>
+      </div>
+
+      <hr class="custom-line" />
+
+      <div class="ulh3Overview">
+        <h2>What was my med-fidelity design lacking?</h2>
+      </div>
+
+      <div class="ulh3Overview">
+        <p>
+          While I had added new interactive elements for users to have a reason
+          to revisit the AAWC website, the design was overall very in line with
+          the original outdated AAWC website because I hadn't broadened my
+          horizon and took all pictures and inspirations from the original
+          website.
+        </p>
+      </div>
+      <div class="ulh3Overview">
+        <p>
+          For my high-fidelity redesign, I focused on keeping the essence of
+          AAWC's branding, like the purples, soft elements, and informative
+          pages, but added a modern twist on the design to revamp the website
+          and give users something exciting to look at.
+        </p>
+      </div>
+      <div class="project-photos">
+        <img
+          src="images/homepageHighFid.jpg"
+          alt="User Interview Research"
+          class="Interview-research-pic"
+        />
+        <p class="subtitles">
+          Sleek & Modern Home Page Without Poor Quality Photos
+        </p>
+      </div>
+      <div class="project-photos">
+        <img
+          src="images/scholarshipHighFid.jpg"
+          alt="User Interview Research"
+          class="Interview-research-pic"
+        />
+        <p class="subtitles">
+          New Scholarship Navigation System That Has Micro-Interactions & Is
+          Informative
+        </p>
+      </div>
+      <div class="ulh3Overview">
+        <p>Learning</p>
+        <h2>Reflection</h2>
+      </div>
+
+      <div class="ulh3Overview">
+        <p>
+          This project was 30 weeks of hard work over the span of one year that
+          drilled UI/UX design and research fundamentals into my head. While I
+          look back on my designs with even more solutions and redesigns, I am
+          proud of the amount of research, tweaking, and genuine analysis that I
+          put into this organization and website. It was a cause that hit close
+          to home and something that was local to me as well. Going forward, I
+          hope to build upon my fundamentals and produce evolved redesigns at a
+          quicker pace and at an enterprise-level.
+        </p>
+      </div>
+
+      <a
+        href="https://www.figma.com/proto/fBU7yLleHCrhbDz33WI4hf/Cina-Ha---UXID-122-001-ch3538-FinalSubmission?node-id=8294-4157&viewport=200%2C109%2C0.21&t=4kNEYhxw2A3tIFZL-1&scaling=min-zoom&content-scaling=fixed&page-id=8294%3A4080"
+        target="_blank"
+      >
+        <button class="btnResume">Open Figma File</button>
+      </a>
+    </section>
+
     <footer>
-      <nav aria-label="Footer">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="portfolio.html" class="current">Portfolio</a>
-        <a href="resume.html">Resume</a>
-      </nav>
+      <div class="footerLeft">
+        <a href="index.html" class="footerRightIconFooter">
+          <img
+            src="svgs/blueWebsiteLogoClear.svg"
+            alt=""
+            class="footerlogo-img"
+          />
+          <span class="flogoTextFooter">Cina Ha</span>
+        </a>
+        <div class="footerLeftFullText">
+          <p class="pHeading">Cina Ha</p>
+          <div class="footerLeftSmallP">
+            <p class="smallPText">UI/UX Designer & Researcher</p>
+            <p class="smallPText">Front End Developer</p>
+          </div>
+        </div>
+      </div>
     </footer>
+    <script src="main.js"></script>
   </body>
 </html>

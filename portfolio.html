@@ -3,66 +3,173 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cina Ha's Portfolio About Page</title>
+    <title>Cina Ha | UI/UX Designer Portfolio</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header>
-      <nav aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="portfolio.html" class="current">Portfolio</a>
-        <a href="resume.html">Resume</a>
+      <nav id="hamburger-nav">
+        <a href="index.html" class="logo">
+          <img src="svgs/blueWebsiteLogoClear.svg" alt="" class="logo-img" />
+          <span class="logoText">Cina Ha</span>
+        </a>
+        <div class="hamburger-menu">
+          <div class="hamburger-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="menu-links">
+            <li class="nav">
+              <a href="index.html" onclick="toggleMenu()">Home</a>
+            </li>
+            <li class="nav">
+              <a href="about.html" onclick="toggleMenu()">About</a>
+            </li>
+            <li class="nav">
+              <a href="portfolio.html" class="current" onclick="toggleMenu()"
+                >Portfolio</a
+              >
+            </li>
+            <li class="nav">
+              <a href="resume.html" onclick="toggleMenu()">Resume</a>
+            </li>
+          </div>
+        </div>
       </nav>
     </header>
-    <main>
-      <section id="portfolio">
-        <div class="center_title_paragraph">
-          <p class="center_title_paragraph">Browse Through My</p>
-          <h1 class="about-title">Portfolio</h1>
-        </div>
-        <section id="projects_portfolio">
-          <p class="portfolio_title">Case Studies</p>
-          <p>Personal and Academic Case Studies</p>
-          <section class="project_card">
-            <h3>Asian American Women's Coalition Case Study</h3>
-            <img src="images/aawcredesign.jpg" class="project-card-image" />
-            <p>
-              A redesign of a Philadelphia non-profit for Asian American women
-              website on three interfaces and deep, meaningful UX research.
+
+    <section id="caseStudies">
+      <div class="csTinyHeading">
+        <p>Browse My Recent</p>
+        <h2>Case Studies</h2>
+      </div>
+      <div class="projectCards">
+        <div class="aawcCard">
+          <img
+            src="images/aawcLogoProjectCard.jpg"
+            alt="Asian American Women's Coalition Case Study Picture With Website Redesign and a Girl Hugging AAWC Rep"
+            class="project-img"
+            onclick="location.href = 'project1.html'"
+          />
+          <div class="aawcPCTxt">
+            <p class="proimgHeader">Asian American Women's Coalition</p>
+            <p class="proimgText">
+              A redesign of a native Philadelphia non-profit website on three
+              interfaces through deep, meaningful UX research.
             </p>
-            <button class="btn" onclick="location.href = 'projects.html'">
-              View Project
-            </button>
-          </section>
-          <section class="project_card">
-            <h3>Britannica HCI Research & Wireframing</h3>
-            <img src="images/britannicalogo.jpg" class="project-card-image" />
-            <p>
-              A wireframe project involving intricate research to improving user
+          </div>
+        </div>
+        <div class="britannicaCard">
+          <img
+            src="images/britannicaLogoProjectCard.jpg"
+            alt="Logo of Britannica Dakr Blue"
+            class="project-img"
+            onclick="location.href = 'project2.html'"
+          />
+          <div class="aawcPCTxt">
+            <p class="proimgHeader">Britannica HCI Research & Wireframing</p>
+            <p class="proimgText">
+              A wireframe project involving intricate research to improve user
               experience through key HCI principles.
             </p>
-            <button class="btn" onclick="location.href = 'project 2.html'">
-              View Project
-            </button>
-          </section>
-        </section>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="digitalArt">
+      <div class="csTinyHeading">
+        <p>Look Through My</p>
+        <h2>Graphic Designs</h2>
+      </div>
+      <div class="cabGD">
+        <p class="cabText">Drexel Campus Activities Board Graphic Designer</p>
+        <div class="cabGDPicContainer">
+          <div>
+            <img
+              src="images/GDspringScrapBook.png"
+              alt="Profile picture"
+              class="gdPic"
+            />
+            <p class="subtitles">Spring Scrapbook Cafe</p>
+          </div>
+          <div>
+            <img
+              src="images/GDfeltPennants.png"
+              alt="Profile picture"
+              class="gdPic"
+            />
+            <p class="subtitles">Felt Pennants Dorm Decor</p>
+          </div>
+          <div>
+            <img
+              src="images/GDinternationalBagCharms.png"
+              alt="Profile picture"
+              class="gdPic"
+            />
+            <p class="subtitles">International Bag Charms</p>
+          </div>
+          <div>
+            <img
+              src="images/GDjellycatBingo.png"
+              alt="Profile picture"
+              class="gdPic"
+            />
+            <p class="subtitles">Jellycat Bingo</p>
+          </div>
+        </div>
+      </div>
 
-        <p class="portfolio_title">Drexel CAB Graphic Designer</p>
-        <p>Sept, 2025 - Present</p>
-        <img src="images/springscrapbook.png" class="portfolio_pictures" />
-        <img src="images/feltPennants.png" class="portfolio_pictures" />
-        <img src="images/bagCharms.png" class="portfolio_pictures" />
-        <img src="images/jellycatBingo.png" class="portfolio_pictures" />
-      </section>
-    </main>
+      <div class="cabGD">
+        <p class="cabText">Drexel Visual Communications 230: VSCM 230</p>
+        <div class="cabGDPicContainer">
+          <div>
+            <img
+              src="images/Ha_C_FinalReductiveObjectPoster_page-0001.jpg"
+              alt="Profile picture"
+              class="gdPic"
+            />
+          </div>
+          <div>
+            <img
+              src="images/Ha_C_FinalObjectPoster_page-0001.jpg"
+              alt="Profile picture"
+              class="gdPic"
+            />
+          </div>
+          <div class="vscmtext2">
+            <p><b>Object Drawing Posters</b></p>
+            <p>
+              These two posters are highly reductive, contrasting,
+              object-drawing posters that I created in VSCM 230. I wanted these
+              two posters to be a series of sorts. The series would show the
+              tape holders falling from the sky, almost like it's falling
+              through a looping hole.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <footer>
-      <nav aria-label="Footer">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="portfolio.html" class="current">Portfolio</a>
-        <a href="resume.html">Resume</a>
-      </nav>
+      <div class="footerLeft">
+        <a href="index.html" class="footerRightIconFooter">
+          <img
+            src="svgs/blueWebsiteLogoClear.svg"
+            alt=""
+            class="footerlogo-img"
+          />
+          <span class="flogoTextFooter">Cina Ha</span>
+        </a>
+        <div class="footerLeftFullText">
+          <p class="pHeading">Cina Ha</p>
+          <div class="footerLeftSmallP">
+            <p class="smallPText">UI/UX Designer & Researcher</p>
+            <p class="smallPText">Front End Developer</p>
+          </div>
+        </div>
+      </div>
     </footer>
+    <script src="main.js"></script>
   </body>
 </html>

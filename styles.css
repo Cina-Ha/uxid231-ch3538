@@ -1,219 +1,630 @@
-/* GENERAL TYPE SELECTORS */
+@font-face {
+  font-family: "Poppins";
+  src: url("fonts/Poppins/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Medium (500) */
+@font-face {
+  font-family: "Poppins";
+  src: url("fonts/Poppins/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins SemiBold (600) */
+@font-face {
+  font-family: "Poppins";
+  src: url("fonts/Poppins/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  --color-background: #ffffff;
-  --main-black: #000000;
-  --dark-accent-darkgray: #3e3e3e;
-  --light-accent-lightgray: #666666;
+  --white: #ffffff;
+  --off-white: #faf6ec;
+  --near-black: #343434;
+  --black: #000000;
+  --main-blue: #1c5596;
+  --light-gray: #595959;
 
-  --font-bold: 650;
-  --font-size-smallest: 0.75rem;
-  --font-size-base: 1rem;
-  --font-size-nav: 16.25px;
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-bold: 600;
 
-  --font-size-bigger: 2rem;
-  --font-size-heading: 3rem;
-  --font-size-heading-2: 2.5rem;
+  --button-font: 0.75rem;
+  --small-font: 1rem;
+  --med-font: 1.25rem;
+  --large-font: 2rem;
+
+  --h1-lineh: 4rem;
+  --h2-lineh: 3rem;
+
+  --nav-font-size: 6vh;
+  --text-font-size-footer: 1rem;
+  --med-font-size-footer: 1.25rem;
 }
 
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-section {
-  margin-block: 2rem;
-  text-align: center;
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--color-background);
-  color: var(--main-black);
-  font-family:
-    system-ui,
-    "Segoe UI",
-    -apple-system,
-    BlinkMacSystemFont,
-    Roboto,
-    sans-serif;
-  font-size: var(--font-size-base);
-  padding: 1rem;
+  /* FONT */
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+
+section {
+  max-width: 80%;
+  margin-inline: auto;
+  margin-block: 2rem;
 }
 
 p {
-  margin-block: 1rem;
-  text-align: left;
+  font-family: "Poppins", sans-serif;
+  font-weight: var(--font-regular);
+  font-size: 1.1rem;
+  color: var(--black);
 }
 
 h1 {
-  font-size: var(--font-size-heading);
+  font-size: 2.5rem;
+  line-height: var(--h1-lineh);
 }
 
 h2 {
-  font-size: var(--font-size-heading-2);
+  font-size: var(--large-font);
+  line-height: var(--h2-lineh);
 }
 
-h3 {
+.smallPText {
+  font-size: 1.1rem;
+}
+
+ol {
+  width: 90%;
+  margin-inline: auto;
+}
+
+/* TRANSITION */
+
+a,
+.btn {
+  transition: all 300ms ease;
+}
+
+/* DESKTOP NAV */
+nav {
+  justify-content: space-between;
+  align-items: center;
+  height: 17vh;
+  width: 70%;
+  margin-inline: auto;
+}
+
+nav a.current {
+  font-weight: var(--font-bold);
+}
+
+.nav-links li {
+  font-size: 1.5rem;
+}
+
+a {
+  /*Image Enlarge on Hover: https://stackoverflow.com/questions/43288553/image-enlarge-on-hover*/
+  display: flex;
+  justify-content: center;
+  text-decoration: none;
+}
+
+a:hover {
+  /*Image Enlarge on Hover: https://stackoverflow.com/questions/43288553/image-enlarge-on-hover*/
+  transform: scale(1.1);
+  color: var(--light-gray);
+}
+
+.logo {
+  align-items: center;
+  gap: 0.5rem;
+  width: fit-content;
+}
+
+.logo-img {
+  height: 2.5rem;
+  width: auto;
+}
+
+.logoText {
+  font-family: "Poppins", sans-serif;
+  font-weight: var(--font-bold);
+  color: var(--main-blue);
+  font-size: 1.5rem;
+}
+/* HAMBURGER MENU */
+header {
+  background-color: var(--white);
+  z-index: 1; /*Google AI: How to move certain images or sections to the front in CSS?*/
+  position: sticky;
+  top: 0;
+  max-width: 80%;
+  margin-inline: auto;
+}
+#hamburger-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 12vh;
+  width: 100%;
+}
+
+.hamburger-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 24px;
+  width: 25px;
+  cursor: pointer;
+  position: relative;
+}
+
+.hamburger-icon span {
+  width: 100%;
+  height: 4px;
+  background-color: var(--main-blue);
+  transition: all 0.3s ease-in-out;
+}
+
+.menu-links {
+  position: fixed;
+  left: 0;
+  width: 375px;
+  max-height: 0;
+  overflow: hidden;
+}
+
+.menu-links.open {
+  max-height: 100vh; /*100% doesn't work since i messed with widths*/
+  width: 375px;
+  top: 12vh;
+}
+
+.nav {
+  /*randomly named but this is the list for nav, used ul/li css down below that messed with this spacing*/
+  padding-bottom: 0;
+}
+
+.menu-links li {
+  list-style: none;
+}
+
+.menu-links a {
+  font-family: "Poppins", sans-serif;
+  font-weight: var(--font-regular);
+  color: var(--white);
+  font-size: 2rem;
+  background: var(--main-blue);
+  padding: 15px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.hamburger-icon.open span:first-child {
+  transform: rotate(45deg) translate(7px, 7px);
+}
+
+.hamburger-icon.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-icon.open span:last-child {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+/* HERO */
+
+#hero {
+  text-align: center;
+  margin-block: 13vh;
+}
+
+.heroImg {
+  width: 30vh;
+  height: auto;
+}
+
+.heroAllText {
+  padding-block: 1rem;
+}
+
+.heroInfoTextButton {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 0.75rem;
+}
+
+.heroTextOne {
+  font-weight: var(--font-bold);
+  color: var(--light-gray);
+}
+
+.heroTextThree {
+  font-weight: var(--font-bold);
+  font-size: var(--med-font);
+  color: var(--light-gray);
+}
+
+.btn {
+  font-weight: var(--font-bold);
+  font-size: var(--button-font);
+  transition: all 300ms ease;
+  padding: 0.75rem;
+  border-radius: 2rem;
+  border: var(--near-black) 0.1rem solid;
+}
+
+/*PROJECTS*/
+#projects {
+  justify-content: center;
+  gap: 3rem;
+}
+
+.projectsTinyHeading {
+  text-align: center;
+  padding-bottom: 2rem;
+}
+
+.project-img {
+  /*Image Enlarge on Hover: https://stackoverflow.com/questions/43288553/image-enlarge-on-hover*/
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.aawcCard,
+.britannicaCard {
+  cursor: pointer;
+  transition: all 300ms ease-in-out;
+}
+
+.aawcCard:hover,
+.britannicaCard:hover {
+  transform: scale(1.05);
+}
+
+.aawcCard {
+  padding-bottom: 2.5rem;
+}
+
+.proimgHeader {
+  font-size: 1.5rem;
+  line-height: 2.5rem;
+  font-weight: var(--font-medium);
+}
+
+.proimgText {
+  font-size: 1.1rem;
+  font-weight: var(--font-regular);
+  line-height: 1.75rem;
+}
+
+/*ABOUT*/
+#about {
+  gap: 3rem;
+}
+
+.aboutFrame > div {
+  a: center;
+  gap: 4rem;
+}
+
+.vectorEx2 {
+  top: 10%;
+  left: 36%;
+  width: 6%;
+}
+
+.vectorStar2 {
+  bottom: 5%;
+  left: 5%;
+  width: 10%;
+}
+
+.about-pic {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.aboutTextFrame {
+  text-align: left;
+  gap: 1rem;
+}
+
+.abouth1 {
+  color: var(--main-blue);
   margin-block: 1rem;
 }
 
-.center_title_paragraph {
+.aboutMeText {
+  padding-bottom: 1rem;
+}
+
+.smallAbtText {
+  font-size: 0.875rem;
+  font-weight: var(--font-regular);
+}
+
+/*PORTFOLIO*/
+
+/*CASE STUDIES*/
+#caseStudies {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.csTinyHeading {
   text-align: center;
+}
+
+.title {
+  color: var(--main-blue);
+}
+
+/* PROJ 1*/
+.userInterviewPic {
+  width: 100%;
+}
+
+.projTimelineInfo p {
+  padding-top: 0rem;
+}
+
+.timelineFrame > div {
+  margin-block: 1rem;
+}
+
+.h3pOverview p {
+  padding-top: 0.5rem;
+}
+
+.ulh3Overview {
+  margin-block: 1.5rem;
+}
+
+.ulh3Overview li {
+  padding-bottom: 0.5rem;
+}
+
+.project-photos {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+
+.initial-research-pic {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.BMC-research-pic {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.custom-line {
+  border: 0;
+  border-top: 2px solid var(--near-black);
+  width: 100%;
+  margin: 20px auto;
+}
+
+.bigFrame p {
+  padding-top: 1rem;
+}
+
+.projSectionTitle p {
+  padding-top: 0rem;
+}
+
+.subtitles {
+  font-weight: var(--font-regular);
+  font-size: 0.75rem;
+  padding-top: 0.5rem;
+}
+
+/*ART*/
+#digitalArt {
+  margin-block: 3rem;
+}
+
+.cabText {
+  font-weight: var(--font-bold);
+  margin-top: 1rem;
+}
+
+.cabGDPicContainer {
+}
+
+.cabGDPicContainer p {
+  text-align: center;
+  padding: 0.5rem 0rem;
+}
+
+.gdPic {
+  width: 100%;
+  height: auto;
+  margin-top: 1.5rem;
+}
+
+.vscmtext2 p {
+  text-align: left;
+}
+
+/*RESUME*/
+
+#resume {
+  text-align: center;
+  gap: 1rem;
+}
+
+#resume h1,
+h2 {
+  color: var(--main-blue);
+}
+
+#resume h2 {
+  font-size: 3rem;
+  margin-block: 2rem;
+}
+
+#resume p {
+  text-align: left;
+  font-size: 1.1rem;
+}
+
+.list {
+  margin-bottom: 2rem;
+}
+
+.resumeDates {
+  align-content: left;
+}
+
+.pDates {
+  margin-top: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+ul {
+  text-align: left;
+  width: 80%;
+  margin-inline: auto;
+}
+
+.resumeList {
+  padding-bottom: 1rem;
+}
+
+li {
+  font-size: 1.1rem;
+  padding-bottom: 0.5rem;
+}
+
+.lastLi {
+  padding-bottom: 0rem;
+}
+
+.resume-title {
+  font-size: 4rem;
 }
 
 .bold {
   font-weight: var(--font-bold);
 }
 
-/* 0. NAVIGATION */
-
-nav,
-nav a {
-  font-size: var(--font-size-nav);
-  text-decoration: none;
-  color: var(--main-black);
-  margin: 0.3rem 0.3rem;
-}
-
-a:hover {
-  font-weight: 600;
-  text-underline-offset: 0.5rem;
-}
-
-nav a.current {
-  text-decoration: underline;
-  text-underline-offset: 0.5rem;
-}
-
-/* NOTE: A > between two selectors is a child combinator. It matches the !second type! only when it's a direct child of the first — not grandchildren, not anything deeper. */
-
-/* TEXT CLASSES*/
-
-.center_title_paragraph {
-  text-align: center;
-}
-
-.btn {
-  background-color: var(--dark-accent-darkgray);
-  color: var(--color-background);
-  font-size: var(--font-size-smallest);
+.btnResume {
+  font-family: "Poppins", sans-serif;
   font-weight: var(--font-bold);
-  padding: 0.75rem;
-  border-radius: 2rem;
-  border: 0;
-  width: fit-content;
-}
-
-.btn:hover {
-  background-color: var(--background-color);
-  color: var(--dark-accent-darkgray);
-  font-size: var(--font-size-smallest);
-  font-weight: var(--font-bold);
-  padding: 0.75rem;
-  border-radius: 2rem;
-  border: 1px solid var(--dark-accent-darkgray);
-  width: fit-content;
-}
-
-/* HERO SECTION */
-
-#hero {
-  margin-block: 3rem;
-}
-
-#smallest-heading-text {
-  font-size: var(--font-size-smallest);
-}
-
-.hero-title {
-  line-height: 0.25rem;
+  border: var(--near-black) 0.1rem solid;
+  color: var(--near-black);
+  padding: 0.75rem 1rem;
+  border-radius: 100px;
   margin-top: 1.5rem;
+  width: auto;
+  background-color: var(--white);
 }
 
-.hero_pfp {
-  margin-top: 1.5rem;
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  object-fit: cover;
+.btnResume:hover {
+  border: var(--near-black) 0.1rem solid;
+  background-color: var(--near-black);
+  color: var(--white);
+  cursor: pointer;
 }
 
-#hero_accent_text {
-  margin-bottom: 2rem;
-  text-align: center;
-  color: var(--light-accent-lightgray);
-  size: var(--font-size-bigger);
-  font-weight: var(--font-bold);
+.skillsRow {
+  margin-block: 0;
 }
 
-/* PROJECTS */
-
-.project_card {
-  margin-bottom: 2rem;
-  padding: 1rem 1rem;
-  gap: 1rem;
-  border: 1px;
-  border-style: solid;
-  border-radius: 32px;
-  border-color: var(--dark-accent-color-text);
-  text-align: center;
+.skillsRow > div {
+  padding-bottom: 1rem;
 }
 
-.project-card-image {
-  width: 100%;
-  height: auto;
-  border-radius: 10%;
+.gwcHeader {
+  padding-top: 1rem;
 }
 
-.projects_h2 {
-  margin-top: -0.5rem;
+/*FOOTER*/
+
+footer {
+  max-width: 80%;
+  margin-inline: auto;
+  padding: 2rem 0;
+  margin-top: 3rem;
+  height: fit-content;
+  margin-inline: auto;
 }
 
-.indexh3 {
-  margin-block: 0rem;
-  margin-bottom: 1rem;
-}
-
-.about-title {
-  line-height: 0rem;
-  margin-bottom: 3rem;
-}
-
-.about_pfp {
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  object-fit: cover;
-}
-
-.about_me_text {
+.footerLeft {
   text-align: left;
+  gap: 0.5rem;
 }
 
-/* RESUME */
-
-ul {
-  text-align: left;
-}
-
-#resume-title {
-  text-align: center;
-}
-
-/* Portfolio */
-
-.portfolio_title {
+.pHeading {
   font-weight: var(--font-bold);
-  font-size: var(--font-size-bigger);
+  padding-top: 0.5rem;
+  font-size: 1.1rem;
 }
 
-.portfolio_pictures {
-  width: 100%;
-  height: auto;
+.footerLeftSmallP {
+  font-size: 1.1rem;
+  padding-bottom: 0.2rem;
 }
 
-.initial-research-pic {
-  width: 100%;
+.tinyFooterImg {
+  height: 6vh;
+  width: auto;
 }
 
-.list {
-  font-size: var(--font-size-base);
+.footerTinySvgText {
+  font-size: 1rem;
+}
+
+.flogoTextFooter {
+  font-family: "Poppins", sans-serif;
+  font-weight: var(--font-bold);
+  color: var(--main-blue);
+  font-size: 1.25rem;
+}
+
+.footerRightIconFooter {
+  justify-content: left;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.footerlogo-img {
+  height: 2rem;
+  width: fit-content;
 }

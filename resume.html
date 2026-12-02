@@ -3,90 +3,174 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cina Ha Resume</title>
+    <title>Cina Ha | UI/UX Designer Portfolio</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header>
-      <nav aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="resume.html" class="current">Resume</a>
+      <nav id="hamburger-nav">
+        <a href="index.html" class="logo">
+          <img src="svgs/blueWebsiteLogoClear.svg" alt="" class="logo-img" />
+          <span class="logoText">Cina Ha</span>
+        </a>
+        <div class="hamburger-menu">
+          <div class="hamburger-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="menu-links">
+            <li class="nav">
+              <a href="index.html" onclick="toggleMenu()">Home</a>
+            </li>
+            <li class="nav">
+              <a href="about.html" onclick="toggleMenu()">About</a>
+            </li>
+            <li class="nav">
+              <a href="portfolio.html" onclick="toggleMenu()">Portfolio</a>
+            </li>
+            <li class="nav">
+              <a href="resume.html" class="current" onclick="toggleMenu()"
+                >Resume</a
+              >
+            </li>
+          </div>
+        </div>
       </nav>
     </header>
-    <main>
-      <section id="resume">
-        <div class="center_title_paragraph">
-          <p class="center_title_paragraph">Look At My</p>
-          <h1 class="about-title">Resume</h1>
+
+    <section id="resume">
+      <h1 class="resume-title">Resume</h1>
+      <a
+        href="https://drive.google.com/file/d/1sRSElOae4cUI_LdbYjcLgY6Rl-iupMUM/view?usp=sharing"
+        target="_blank"
+      >
+        <button class="btnResume">Download Resume</button>
+      </a>
+      <h2>Education</h2>
+      <div class="resumeDates">
+        <p><b>Drexel University,</b> Bachelor of Science</p>
+        <p class="pDates">Sept 2025 - Jun 2030</p>
+      </div>
+
+      <ul class="list">
+        <li>
+          <b>User Experience & Interaction Design Major,</b> Human-Computer
+          Interaction Minor
+        </li>
+        <li class="lastLi">GPA: 3.87, Dean's List</li>
+      </ul>
+      <h2>Skills</h2>
+      <div class="skillsRow">
+        <div>
+          <p class="bold">Front End Development</p>
+          <p class="b1">HTML, CSS, JavaScript, Visual Studio Code, GitHub</p>
         </div>
-        <a
-          href="https://drive.google.com/file/d/1sRSElOae4cUI_LdbYjcLgY6Rl-iupMUM/view?usp=sharing"
-          target="_blank"
-        >
-          <button class="btn">Download Resume</button>
-        </a>
-        <h2>Education</h2>
+
+        <div>
+          <p class="bold">UI Design</p>
+          <p>
+            Figma, Adobe Creative Cloud (Photoshop, Illustrator), Framer,
+            Balsamiq, Miro
+          </p>
+        </div>
+
+        <div class="lastLi">
+          <p class="bold">UX Research</p>
+          <p>
+            Wireframing, Prototyping, Journey Maps, User Personas, Business
+            Analysis (SWOT Analysis, KPIs, 7Ps), User Surveys, User Testing,
+            User Interview
+          </p>
+        </div>
+      </div>
+      <h2>Work Experience</h2>
+      <div class="resumeDates">
         <p>
-          <b>Drexel University</b>, Philadelphia, PA --
-          <i>Bachelor of Science</i>
+          <b>Student IT Support Assistant,</b> Drexel University | Philadelphia,
+          PA
         </p>
-        <ul class="list">
-          <li>Anticipated Graduation: 2030</li>
-          <li>
-            User Experience & Interaction Design Major, Human-Computer
-            Interaction Minor
-          </li>
-          <li>GPA: 3.87, Dean's List</li>
-        </ul>
-        <h2>Skills</h2>
-        <p class="bold">Front End Development</p>
-        <p>
-          Adobe Creative Cloud (Photoshop, Illustrator), Figma, Framer,
-          Balsamiq, Miro
+        <p class="pDates">Sept 2026 - Present</p>
+      </div>
+      <ul>
+        <li>
+          Troubleshoot hardware, software, Drexel faculty and students through
+          system diagnostics
+        </li>
+        <li>
+          Manage Audio/Video and Echo systems in classrooms to prevent and
+          resolve issues quickly during class times
+        </li>
+        <li>
+          Handle IT help requests through TeamDynamix by responding to tickets,
+          documenting troubleshooting steps, and escalating complex issues to
+          full-time IT staff
+        </li>
+        <li class="lastLi">
+          Work alongside and report to a large team of 20+ student IT assistants
+          and IT professionals/executives
+        </li>
+      </ul>
+
+      <h2>Leadership Experience</h2>
+      <div class="resumeDates">
+        <p><b>Teen Esports Center Manager,</b> Free Library of Philadelphia</p>
+        <p class="pDates">Sept 2026 - Present</p>
+      </div>
+      <ul>
+        <li>
+          Manage weekly video game console set-up for teens and prevent boot-up
+          issues
+        </li>
+        <li>
+          Form/manage teams with teens for local Esports tournaments (Super
+          Smash Bros.)
+        </li>
+        <li>
+          Find local Esports tournaments, figuring out logistics with the
+          librarians (Transport, Practice Dates, Applications)
+        </li>
+      </ul>
+      <div class="resumeDates">
+        <p class="gwcHeader">
+          <b>Girls Who Code Lead Student Teacher,</b> Cheltenham Elementary
+          School
         </p>
-        <p class="bold">Programming</p>
-        <p>HTML, CSS, JavaScript, Visual Studio Code, GitHub</p>
-        <p class="bold">UI/UX Design & Research</p>
-        <p>
-          Wireframing, Prototyping, Journey Maps, User Personas, Business
-          Analysis (SWOT Analysis, KPIs, 7Ps), User Surveys, User Testing, User
-          Interview
-        </p>
-        <h2>Work Experience</h2>
-        <p>
-          <b>Student IT Support Assistant,</b> Drexel School of Computer and
-          Information Sciences -- <i>Sept, 2026 - Present</i>
-        </p>
-        <ul class="list">
-          <li>
-            Troubleshoot hardware, software, and network connectivity issues for
-            Drexel faculty and students through system diagnostics
-          </li>
-          <li>
-            Manage Audio/Video and Echo systems in classrooms to prevent and
-            resolve issues quickly during class times
-          </li>
-          <li>
-            Handle IT help requests through TeamDynamix by responding to
-            tickets, documenting troubleshooting steps, and escalating complex
-            issues to full-time IT staff
-          </li>
-          <li>
-            Work alongside and report to a large team of 20+ student IT
-            assistants and IT professionals/executives
-          </li>
-        </ul>
-      </section>
-    </main>
+        <p class="pDates">Dec 2021 – May 2025</p>
+      </div>
+      <ul>
+        <li>Curated weekly computer science lesson plans</li>
+        <li>Managed a classroom of 20+ 3rd-4th graders</li>
+        <li>
+          Helped students with individual coding activities (Sketch, Code.org)
+        </li>
+        <li>Interviewed 10+ potential student volunteers</li>
+        <li>
+          Troubleshot computers and student accounts linked to the school
+          district
+        </li>
+      </ul>
+    </section>
+
     <footer>
-      <nav aria-label="Footer">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="resume.html" class="current">Resume</a>
-      </nav>
+      <div class="footerLeft">
+        <a href="index.html" class="footerRightIconFooter">
+          <img
+            src="svgs/blueWebsiteLogoClear.svg"
+            alt=""
+            class="footerlogo-img"
+          />
+          <span class="flogoTextFooter">Cina Ha</span>
+        </a>
+        <div class="footerLeftFullText">
+          <p class="pHeading">Cina Ha</p>
+          <div class="footerLeftSmallP">
+            <p class="smallPText">UI/UX Designer & Researcher</p>
+            <p class="smallPText">Front End Developer</p>
+          </div>
+        </div>
+      </div>
     </footer>
+    <script src="main.js"></script>
   </body>
 </html>
